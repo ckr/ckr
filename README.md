@@ -8,13 +8,13 @@
 
 ### 📫 Connect with me:
 
-[<img align="left" alt="kouloumbris.com" width="32px" src="https://raw.githubusercontent.com/iconic/open-iconic/master/svg/globe.svg" />][website]
-[<img align="left" alt="justckr | Twitter" width="32px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/twitter.svg" />][twitter]
-[<img align="left" alt="justckr@mastodon.social | Mastodon" width="32px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/mastodon.svg" />][mastodon]
-[<img align="left" alt="justckr | LinkedIn" width="32px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
-[<img align="left" alt="justckr | Facebook" width="32px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/facebook.svg" />][facebook]
-[<img align="left" alt="justckr | Instagram" width="32px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/instagram.svg" />][instagram]
-[<img align="left" alt="justckr | Flickr" width="32px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/flickr.svg" />][flickr]
+<a href="https://kouloumbris.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/globe-dark.svg" /><img align="left" alt="kouloumbris.com" width="32" src="./assets/icons/globe-light.svg" /></picture></a>
+<a href="https://twitter.com/justckr"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/twitter-dark.svg" /><img align="left" alt="justckr | Twitter" width="32" src="./assets/icons/twitter-light.svg" /></picture></a>
+<a href="https://mastodon.social/@justckr"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/mastodon-dark.svg" /><img align="left" alt="justckr@mastodon.social | Mastodon" width="32" src="./assets/icons/mastodon-light.svg" /></picture></a>
+<a href="https://linkedin.com/in/justckr"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/linkedin-dark.svg" /><img align="left" alt="justckr | LinkedIn" width="32" src="./assets/icons/linkedin-light.svg" /></picture></a>
+<a href="https://fb.com/justckr"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/facebook-dark.svg" /><img align="left" alt="justckr | Facebook" width="32" src="./assets/icons/facebook-light.svg" /></picture></a>
+<a href="https://instagram.com/justckr"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/instagram-dark.svg" /><img align="left" alt="justckr | Instagram" width="32" src="./assets/icons/instagram-light.svg" /></picture></a>
+<a href="https://www.flickr.com/photos/justckr"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/flickr-dark.svg" /><img align="left" alt="justckr | Flickr" width="32" src="./assets/icons/flickr-light.svg" /></picture></a>
 
 <br/><br/>
 
