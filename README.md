@@ -24,6 +24,7 @@
 
 <!-- BLOG-POST-LIST:START -->
 
+- [GNU Stow](https://kouloumbris.com/archives/gnu-stow/)
 - [URL Shortener](https://kouloumbris.com/archives/url-shortener/)
 - [DotFiles](https://kouloumbris.com/archives/dotfiles/)
 - [Site update](https://kouloumbris.com/archives/site-update/)
@@ -32,8 +33,6 @@
 <!-- BLOG-POST-LIST:END -->
 
 ---
-
-<img align="left" alt="ckr's Github Stats" src="https://github-readme-stats.vercel.app/api?username=ckr&show_icons=true&hide_border=true" />
 
 [website]: https://kouloumbris.com
 [twitter]: https://twitter.com/justckr
